@@ -1,0 +1,7 @@
+{
+  "name": "SaaS AI Voice Agent",
+  "description": "A professional AI-powered chatbot and voice agent application for SaaS businesses, featuring real-time conversations with Gemini, multi-language support, and business-centric features.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
